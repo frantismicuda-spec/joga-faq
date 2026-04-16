@@ -2,7 +2,9 @@
 <html lang="sk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAQ – Jóga a meditácia</title>
+
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -10,6 +12,7 @@
             margin: 0;
             padding: 20px;
         }
+
         .container {
             max-width: 800px;
             margin: auto;
@@ -18,12 +21,15 @@
             border-radius: 10px;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
+
         h1 {
             text-align: center;
         }
+
         .faq {
             margin-top: 20px;
         }
+
         .question {
             background: #e9f0f5;
             padding: 12px;
@@ -31,16 +37,31 @@
             cursor: pointer;
             border-radius: 5px;
             font-weight: bold;
+            transition: 0.2s;
         }
+
+        .question:hover {
+            background: #dce7f0;
+        }
+
         .answer {
-            display: none;
-            padding: 10px;
+            max-height: 0;
+            overflow: hidden;
+            padding: 0 10px;
             border-left: 3px solid #4a90e2;
             margin-bottom: 10px;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .answer.open {
+            padding: 10px;
+            max-height: 200px;
         }
     </style>
 </head>
+
 <body>
+
 <div class="container">
     <h1>FAQ – Jóga a meditácia</h1>
     <p>Najčastejšie otázky a odpovede pre začiatočníkov</p>
@@ -75,11 +96,14 @@
 </div>
 
 <script>
-const questions = document.querySelectorAll('.question');
-questions.forEach(q => {
-    q.addEventListener('click', () => {
-        const answer = q.nextElementSibling;
-        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+document.addEventListener("DOMContentLoaded", () => {
+    const questions = document.querySelectorAll(".question");
+
+    questions.forEach(q => {
+        q.addEventListener("click", () => {
+            const answer = q.nextElementSibling;
+            answer.classList.toggle("open");
+        });
     });
 });
 </script>
