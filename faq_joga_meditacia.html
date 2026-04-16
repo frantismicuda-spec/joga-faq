@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>FAQ – Jóga a meditácia</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+        }
+        .faq {
+            margin-top: 20px;
+        }
+        .question {
+            background: #e9f0f5;
+            padding: 12px;
+            margin: 10px 0;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .answer {
+            display: none;
+            padding: 10px;
+            border-left: 3px solid #4a90e2;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>FAQ – Jóga a meditácia</h1>
+    <p>Najčastejšie otázky a odpovede pre začiatočníkov</p>
+
+    <div class="faq">
+
+        <div class="question">Čo je jóga?</div>
+        <div class="answer">Jóga je spojenie tela, mysle a dychu prostredníctvom cvičenia, dýchania a meditácie.</div>
+
+        <div class="question">Ako začať s jogou?</div>
+        <div class="answer">Začni s jednoduchými pozíciami doma 10–15 minút denne a postupne pridávaj náročnejšie cviky.</div>
+
+        <div class="question">Musím byť flexibilný, aby som mohol cvičiť jogu?</div>
+        <div class="answer">Nie, flexibilita sa zlepšuje postupne počas pravidelného cvičenia.</div>
+
+        <div class="question">Čo je meditácia?</div>
+        <div class="answer">Meditácia je technika upokojenia mysle a sústredenia sa na prítomný okamih.</div>
+
+        <div class="question">Ako meditovať ako začiatočník?</div>
+        <div class="answer">Sadni si pohodlne, sústreď sa na dych a pokús sa nechať myšlienky voľne plynúť.</div>
+
+        <div class="question">Ako často by som mal meditovať?</div>
+        <div class="answer">Stačí 5–10 minút denne, dôležitá je pravidelnosť.</div>
+
+        <div class="question">Je joga vhodná pre každého?</div>
+        <div class="answer">Áno, existujú rôzne úrovne a štýly vhodné pre všetky vekové kategórie.</div>
+
+        <div class="question">Pomáha joga pri strese?</div>
+        <div class="answer">Áno, zlepšuje dýchanie, uvoľňuje telo a znižuje stres.</div>
+
+    </div>
+</div>
+
+<script>
+const questions = document.querySelectorAll('.question');
+questions.forEach(q => {
+    q.addEventListener('click', () => {
+        const answer = q.nextElementSibling;
+        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+    });
+});
+</script>
+
+</body>
+</html>
